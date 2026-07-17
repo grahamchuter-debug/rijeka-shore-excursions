@@ -1,7 +1,8 @@
 {
   // WORKERS STATIC ASSETS — Rijeka Shore Excursions
-  // Apex Custom Domain on the Worker. www → apex via Cloudflare Redirect Rule
-  // (not a second Worker origin).
+  // Apex + www Custom Domains on the Worker.
+  // Preferred long-term: www → apex 301 Redirect Rule, then remove www Custom Domain.
+  // Until Zone DNS Edit is available, both hostnames are attached so www resolves.
   "name": "rijeka-shore-excursions",
   "compatibility_date": "2026-07-17",
   "workers_dev": true,
@@ -14,6 +15,10 @@
   "routes": [
     {
       "pattern": "rijekashoreexcursions.com",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.rijekashoreexcursions.com",
       "custom_domain": true
     }
   ]
