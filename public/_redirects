@@ -1,0 +1,8 @@
+# Path aliases → canonical routes (Workers Static Assets: relative URLs only).
+# Host-level www/http → apex redirects: Cloudflare Redirect Rules + Always Use HTTPS.
+# Do not add absolute https:// host rules here.
+
+/cruise-port-guide /rijeka-cruise-port-guide/ 301
+/cruise-port-guide/ /rijeka-cruise-port-guide/ 301
+/ship-schedules/rijeka /rijeka-cruise-schedule/ 301
+/ship-schedules/rijeka/ /rijeka-cruise-schedule/ 301

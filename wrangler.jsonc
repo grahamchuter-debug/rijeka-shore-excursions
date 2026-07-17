@@ -1,0 +1,20 @@
+{
+  // WORKERS STATIC ASSETS — Rijeka Shore Excursions
+  // Apex Custom Domain on the Worker. www → apex via Cloudflare Redirect Rule
+  // (not a second Worker origin).
+  "name": "rijeka-shore-excursions",
+  "compatibility_date": "2026-07-17",
+  "workers_dev": true,
+  "preview_urls": true,
+  "assets": {
+    "directory": "./out",
+    "html_handling": "force-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "routes": [
+    {
+      "pattern": "rijekashoreexcursions.com",
+      "custom_domain": true
+    }
+  ]
+}
