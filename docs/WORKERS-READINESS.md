@@ -8,22 +8,23 @@
 | Wrangler config | `wrangler.jsonc` |
 | Compatibility date | `2026-07-17` |
 | Canonical | `https://rijekashoreexcursions.com` |
-| www behaviour | Permanent redirect `www` → apex (Redirect Rule; not a second Worker origin) |
-| Custom domains in Wrangler | **Omitted until explicit deployment approval** |
+| workers.dev | `https://rijeka-shore-excursions.dark-violet-8d91.workers.dev` |
+| Apex Custom Domain | Attached and live (`cert_id` present) |
+| www Custom Domain | Attached and live (`cert_id` present) |
 | Pages | **Do not use** — `npm run pages:deploy` exits with error |
 
-## Pre-deploy checklist
+## Deploy status (2026-07-17)
 
-1. Site audited and explicitly approved for deploy
-2. Confirm Cloudflare zone for `rijekashoreexcursions.com` is Active
-3. Confirm Worker name `rijeka-shore-excursions` is unused in the account
-4. Run `npm run qa:full`
-5. Smoke on `*.workers.dev` only first
-6. Attach apex Custom Domain only after approval
-7. Add www → apex Redirect Rule after apex is live
+- GitHub: `https://github.com/grahamchuter-debug/rijeka-shore-excursions.git` (`main`)
+- Worker deployed; apex and www Custom Domains enabled
+- Smoke verified remotely: homepage and tour pages on apex; homepage on www
+- Preferred long-term www → apex **301 Redirect Rule** not yet applied (Wrangler OAuth lacks Zone DNS Edit). Both hostnames currently serve the Worker directly.
 
-## Blockers before production attach
+## Optional follow-up (dashboard)
 
-- Explicit human approval required (do not deploy until then)
-- Cruise schedule JSON currently empty — research in progress; do not invent calls
-- Affiliate tracking query params not confirmed for the network (product URLs are live absolute SEG links)
+When a token with Zone DNS Edit / Rules Edit is available:
+
+1. Add Redirect Rule: hostname `www.rijekashoreexcursions.com` → `concat("https://rijekashoreexcursions.com", http.request.uri.path)` with query preserved, status **301**
+2. Remove www as a Worker Custom Domain (leave apex only)
+3. Keep www as proxied placeholder DNS (`AAAA 100::` or `A 192.0.2.1`) for the redirect target
+4. Confirm Always Use HTTPS is on
