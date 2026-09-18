@@ -1,47 +1,12 @@
 [
   {
-    "date": "2026-07-17",
-    "ship": "Costa Deliziosa",
-    "cruiseLine": "Costa Cruises",
-    "arrival": "13:00",
-    "departure": "20:00",
-    "timeInPort": "7 hours",
-    "terminal": "",
-    "callType": "scheduled",
-    "notes": "Research schedule from published cruise-timetable sources; berth arrangements can vary. Confirm with your cruise line before sailing."
-  },
-  {
-    "date": "2026-07-19",
-    "ship": "Explora II",
-    "cruiseLine": "Explora Journeys",
-    "arrival": "09:00",
-    "departure": "20:00",
-    "timeInPort": "11 hours",
-    "terminal": "",
-    "callType": "scheduled",
-    "notes": "Research schedule from published cruise-timetable sources; berth arrangements can vary. Confirm with your cruise line before sailing."
-  },
-  {
-    "date": "2026-07-21",
-    "ship": "Seven Seas Splendor",
-    "cruiseLine": "Regent Seven Seas Cruises",
-    "arrival": "08:00",
-    "departure": "19:00",
-    "timeInPort": "11 hours",
-    "terminal": "",
-    "callType": "scheduled",
-    "notes": "Research schedule from published cruise-timetable sources; berth arrangements can vary. Confirm with your cruise line before sailing."
-  },
-  {
     "date": "2026-08-03",
     "ship": "Marella Explorer 2",
     "cruiseLine": "Marella Cruises",
     "arrival": "08:00",
     "departure": "18:00",
-    "timeInPort": "10 hours",
-    "terminal": "",
-    "callType": "scheduled",
-    "notes": "Research schedule from published cruise-timetable sources; berth arrangements can vary. Confirm with your cruise line before sailing."
+    "callType": "Port of call",
+    "timeInPort": "10h"
   },
   {
     "date": "2026-08-09",
@@ -49,21 +14,17 @@
     "cruiseLine": "Explora Journeys",
     "arrival": "09:00",
     "departure": "20:00",
-    "timeInPort": "11 hours",
-    "terminal": "",
-    "callType": "scheduled",
-    "notes": "Research schedule from published cruise-timetable sources; berth arrangements can vary. Confirm with your cruise line before sailing."
+    "callType": "Port of call",
+    "timeInPort": "11h"
   },
   {
     "date": "2026-08-26",
     "ship": "AIDAblu",
-    "cruiseLine": "AIDA Cruises",
+    "cruiseLine": "AIDA",
     "arrival": "08:00",
     "departure": "18:00",
-    "timeInPort": "10 hours",
-    "terminal": "",
-    "callType": "scheduled",
-    "notes": "Research schedule from published cruise-timetable sources; berth arrangements can vary. Confirm with your cruise line before sailing."
+    "callType": "Port of call",
+    "timeInPort": "10h"
   },
   {
     "date": "2026-08-30",
@@ -71,10 +32,8 @@
     "cruiseLine": "Explora Journeys",
     "arrival": "09:00",
     "departure": "20:00",
-    "timeInPort": "11 hours",
-    "terminal": "",
-    "callType": "scheduled",
-    "notes": "Research schedule from published cruise-timetable sources; berth arrangements can vary. Confirm with your cruise line before sailing."
+    "callType": "Port of call",
+    "timeInPort": "11h"
   },
   {
     "date": "2026-09-13",
@@ -82,10 +41,8 @@
     "cruiseLine": "Regent Seven Seas Cruises",
     "arrival": "08:00",
     "departure": "18:00",
-    "timeInPort": "10 hours",
-    "terminal": "",
-    "callType": "scheduled",
-    "notes": "Research schedule from published cruise-timetable sources; berth arrangements can vary. Confirm with your cruise line before sailing."
+    "callType": "Port of call",
+    "timeInPort": "10h"
   },
   {
     "date": "2026-09-20",
@@ -93,10 +50,8 @@
     "cruiseLine": "Explora Journeys",
     "arrival": "09:00",
     "departure": "20:00",
-    "timeInPort": "11 hours",
-    "terminal": "",
-    "callType": "scheduled",
-    "notes": "Research schedule from published cruise-timetable sources; berth arrangements can vary. Confirm with your cruise line before sailing."
+    "callType": "Port of call",
+    "timeInPort": "11h"
   },
   {
     "date": "2026-09-24",
@@ -104,10 +59,8 @@
     "cruiseLine": "Holland America Line",
     "arrival": "07:00",
     "departure": "16:00",
-    "timeInPort": "9 hours",
-    "terminal": "",
-    "callType": "scheduled",
-    "notes": "Research schedule from published cruise-timetable sources; berth arrangements can vary. Confirm with your cruise line before sailing."
+    "callType": "Port of call",
+    "timeInPort": "9h"
   },
   {
     "date": "2026-09-28",
@@ -115,10 +68,8 @@
     "cruiseLine": "Marella Cruises",
     "arrival": "08:00",
     "departure": "18:00",
-    "timeInPort": "10 hours",
-    "terminal": "",
-    "callType": "scheduled",
-    "notes": "Research schedule from published cruise-timetable sources; berth arrangements can vary. Confirm with your cruise line before sailing."
+    "callType": "Port of call",
+    "timeInPort": "10h"
   },
   {
     "date": "2026-10-05",
@@ -126,10 +77,8 @@
     "cruiseLine": "Oceania Cruises",
     "arrival": "07:00",
     "departure": "17:00",
-    "timeInPort": "10 hours",
-    "terminal": "",
-    "callType": "scheduled",
-    "notes": "Research schedule from published cruise-timetable sources; berth arrangements can vary. Confirm with your cruise line before sailing."
+    "callType": "Port of call",
+    "timeInPort": "10h"
   },
   {
     "date": "2026-10-11",
@@ -137,10 +86,8 @@
     "cruiseLine": "Explora Journeys",
     "arrival": "09:00",
     "departure": "20:00",
-    "timeInPort": "11 hours",
-    "terminal": "",
-    "callType": "scheduled",
-    "notes": "Research schedule from published cruise-timetable sources; berth arrangements can vary. Confirm with your cruise line before sailing."
+    "callType": "Port of call",
+    "timeInPort": "11h"
   },
   {
     "date": "2026-10-18",
@@ -148,10 +95,8 @@
     "cruiseLine": "Regent Seven Seas Cruises",
     "arrival": "08:00",
     "departure": "18:00",
-    "timeInPort": "10 hours",
-    "terminal": "",
-    "callType": "scheduled",
-    "notes": "Research schedule from published cruise-timetable sources; berth arrangements can vary. Confirm with your cruise line before sailing."
+    "callType": "Port of call",
+    "timeInPort": "10h"
   },
   {
     "date": "2026-10-20",
@@ -159,10 +104,8 @@
     "cruiseLine": "Silversea Cruises",
     "arrival": "08:00",
     "departure": "18:00",
-    "timeInPort": "10 hours",
-    "terminal": "",
-    "callType": "scheduled",
-    "notes": "Research schedule from published cruise-timetable sources; berth arrangements can vary. Confirm with your cruise line before sailing."
+    "callType": "Port of call",
+    "timeInPort": "10h"
   },
   {
     "date": "2026-10-24",
@@ -170,10 +113,8 @@
     "cruiseLine": "Oceania Cruises",
     "arrival": "07:00",
     "departure": "17:00",
-    "timeInPort": "10 hours",
-    "terminal": "",
-    "callType": "scheduled",
-    "notes": "Research schedule from published cruise-timetable sources; berth arrangements can vary. Confirm with your cruise line before sailing."
+    "callType": "Port of call",
+    "timeInPort": "10h"
   },
   {
     "date": "2026-10-28",
@@ -181,10 +122,8 @@
     "cruiseLine": "Explora Journeys",
     "arrival": "09:00",
     "departure": "20:00",
-    "timeInPort": "11 hours",
-    "terminal": "",
-    "callType": "scheduled",
-    "notes": "Research schedule from published cruise-timetable sources; berth arrangements can vary. Confirm with your cruise line before sailing."
+    "callType": "Port of call",
+    "timeInPort": "11h"
   },
   {
     "date": "2026-11-24",
@@ -192,10 +131,8 @@
     "cruiseLine": "Oceania Cruises",
     "arrival": "07:00",
     "departure": "18:00",
-    "timeInPort": "11 hours",
-    "terminal": "",
-    "callType": "scheduled",
-    "notes": "Research schedule from published cruise-timetable sources; berth arrangements can vary. Confirm with your cruise line before sailing."
+    "callType": "Port of call",
+    "timeInPort": "11h"
   },
   {
     "date": "2027-05-07",
@@ -203,10 +140,8 @@
     "cruiseLine": "Oceania Cruises",
     "arrival": "07:00",
     "departure": "15:00",
-    "timeInPort": "8 hours",
-    "terminal": "",
-    "callType": "scheduled",
-    "notes": "Research schedule from published cruise-timetable sources; berth arrangements can vary. Confirm with your cruise line before sailing."
+    "callType": "Port of call",
+    "timeInPort": "8h"
   },
   {
     "date": "2027-05-14",
@@ -214,21 +149,35 @@
     "cruiseLine": "Costa Cruises",
     "arrival": "08:00",
     "departure": "18:00",
-    "timeInPort": "10 hours",
-    "terminal": "",
-    "callType": "scheduled",
-    "notes": "Research schedule from published cruise-timetable sources; berth arrangements can vary. Confirm with your cruise line before sailing."
+    "callType": "Port of call",
+    "timeInPort": "10h"
+  },
+  {
+    "date": "2027-05-22",
+    "ship": "Mein Schiff 4",
+    "cruiseLine": "TUI Cruises",
+    "arrival": "07:30",
+    "departure": "18:00",
+    "callType": "Port of call",
+    "timeInPort": "10h 30m"
   },
   {
     "date": "2027-05-26",
     "ship": "AIDAblu",
-    "cruiseLine": "AIDA Cruises",
+    "cruiseLine": "AIDA",
     "arrival": "08:00",
     "departure": "18:00",
-    "timeInPort": "10 hours",
-    "terminal": "",
-    "callType": "scheduled",
-    "notes": "Research schedule from published cruise-timetable sources; berth arrangements can vary. Confirm with your cruise line before sailing."
+    "callType": "Port of call",
+    "timeInPort": "10h"
+  },
+  {
+    "date": "2027-06-05",
+    "ship": "Mein Schiff 4",
+    "cruiseLine": "TUI Cruises",
+    "arrival": "07:30",
+    "departure": "18:00",
+    "callType": "Port of call",
+    "timeInPort": "10h 30m"
   },
   {
     "date": "2027-06-11",
@@ -236,10 +185,17 @@
     "cruiseLine": "Oceania Cruises",
     "arrival": "07:00",
     "departure": "17:00",
-    "timeInPort": "10 hours",
-    "terminal": "",
-    "callType": "scheduled",
-    "notes": "Research schedule from published cruise-timetable sources; berth arrangements can vary. Confirm with your cruise line before sailing."
+    "callType": "Port of call",
+    "timeInPort": "10h"
+  },
+  {
+    "date": "2027-06-21",
+    "ship": "Marella Discovery 2",
+    "cruiseLine": "Marella Cruises",
+    "arrival": "08:00",
+    "departure": "18:00",
+    "callType": "Port of call",
+    "timeInPort": "10h"
   },
   {
     "date": "2027-06-25",
@@ -247,32 +203,89 @@
     "cruiseLine": "Costa Cruises",
     "arrival": "08:00",
     "departure": "18:00",
-    "timeInPort": "10 hours",
-    "terminal": "",
-    "callType": "scheduled",
-    "notes": "Research schedule from published cruise-timetable sources; berth arrangements can vary. Confirm with your cruise line before sailing."
+    "callType": "Port of call",
+    "timeInPort": "10h"
+  },
+  {
+    "date": "2027-06-26",
+    "ship": "Mein Schiff 4",
+    "cruiseLine": "TUI Cruises",
+    "arrival": "07:30",
+    "departure": "18:00",
+    "callType": "Port of call",
+    "timeInPort": "10h 30m"
+  },
+  {
+    "date": "2027-07-05",
+    "ship": "Mein Schiff 4",
+    "cruiseLine": "TUI Cruises",
+    "arrival": "09:00",
+    "departure": "19:30",
+    "callType": "Port of call",
+    "timeInPort": "10h 30m"
   },
   {
     "date": "2027-07-07",
     "ship": "AIDAblu",
-    "cruiseLine": "AIDA Cruises",
+    "cruiseLine": "AIDA",
     "arrival": "08:00",
     "departure": "18:00",
-    "timeInPort": "10 hours",
-    "terminal": "",
-    "callType": "scheduled",
-    "notes": "Research schedule from published cruise-timetable sources; berth arrangements can vary. Confirm with your cruise line before sailing."
+    "callType": "Port of call",
+    "timeInPort": "10h"
+  },
+  {
+    "date": "2027-07-19",
+    "ship": "Mein Schiff 4",
+    "cruiseLine": "TUI Cruises",
+    "arrival": "09:00",
+    "departure": "19:30",
+    "callType": "Port of call",
+    "timeInPort": "10h 30m"
+  },
+  {
+    "date": "2027-07-28",
+    "ship": "Seven Seas Prestige",
+    "cruiseLine": "Regent Seven Seas Cruises",
+    "arrival": "11:00",
+    "departure": "19:00",
+    "callType": "Port of call",
+    "timeInPort": "8h"
+  },
+  {
+    "date": "2027-07-31",
+    "ship": "Mein Schiff 4",
+    "cruiseLine": "TUI Cruises",
+    "arrival": "07:30",
+    "departure": "18:00",
+    "callType": "Port of call",
+    "timeInPort": "10h 30m"
+  },
+  {
+    "date": "2027-08-16",
+    "ship": "Mein Schiff 4",
+    "cruiseLine": "TUI Cruises",
+    "arrival": "09:00",
+    "departure": "19:30",
+    "callType": "Port of call",
+    "timeInPort": "10h 30m"
   },
   {
     "date": "2027-08-18",
     "ship": "AIDAblu",
-    "cruiseLine": "AIDA Cruises",
+    "cruiseLine": "AIDA",
     "arrival": "08:00",
     "departure": "18:00",
-    "timeInPort": "10 hours",
-    "terminal": "",
-    "callType": "scheduled",
-    "notes": "Research schedule from published cruise-timetable sources; berth arrangements can vary. Confirm with your cruise line before sailing."
+    "callType": "Port of call",
+    "timeInPort": "10h"
+  },
+  {
+    "date": "2027-08-20",
+    "ship": "Norwegian Gem",
+    "cruiseLine": "Norwegian Cruise Line",
+    "arrival": "11:00",
+    "departure": "19:00",
+    "callType": "Port of call",
+    "timeInPort": "8h"
   },
   {
     "date": "2027-09-03",
@@ -280,10 +293,44 @@
     "cruiseLine": "Costa Cruises",
     "arrival": "08:00",
     "departure": "18:00",
-    "timeInPort": "10 hours",
-    "terminal": "",
-    "callType": "scheduled",
-    "notes": "Research schedule from published cruise-timetable sources; berth arrangements can vary. Confirm with your cruise line before sailing."
+    "callType": "Port of call",
+    "timeInPort": "10h"
+  },
+  {
+    "date": "2027-09-07",
+    "ship": "Seabourn Ovation",
+    "cruiseLine": "Seabourn",
+    "arrival": "08:00",
+    "departure": "18:00",
+    "callType": "Port of call",
+    "timeInPort": "10h"
+  },
+  {
+    "date": "2027-09-09",
+    "ship": "Seven Seas Mariner",
+    "cruiseLine": "Regent Seven Seas Cruises",
+    "arrival": "10:30",
+    "departure": "18:00",
+    "callType": "Port of call",
+    "timeInPort": "7h 30m"
+  },
+  {
+    "date": "2027-09-12",
+    "ship": "Seven Seas Mariner",
+    "cruiseLine": "Regent Seven Seas Cruises",
+    "arrival": "08:00",
+    "departure": "17:00",
+    "callType": "Port of call",
+    "timeInPort": "9h"
+  },
+  {
+    "date": "2027-09-15",
+    "ship": "Seven Seas Prestige",
+    "cruiseLine": "Regent Seven Seas Cruises",
+    "arrival": "11:00",
+    "departure": "19:00",
+    "callType": "Port of call",
+    "timeInPort": "8h"
   },
   {
     "date": "2027-10-01",
@@ -291,10 +338,17 @@
     "cruiseLine": "Costa Cruises",
     "arrival": "08:00",
     "departure": "18:00",
-    "timeInPort": "10 hours",
-    "terminal": "",
-    "callType": "scheduled",
-    "notes": "Research schedule from published cruise-timetable sources; berth arrangements can vary. Confirm with your cruise line before sailing."
+    "callType": "Port of call",
+    "timeInPort": "10h"
+  },
+  {
+    "date": "2027-10-08",
+    "ship": "Oceania Sonata",
+    "cruiseLine": "Oceania Cruises",
+    "arrival": "07:00",
+    "departure": "17:00",
+    "callType": "Port of call",
+    "timeInPort": "10h"
   },
   {
     "date": "2027-10-17",
@@ -302,9 +356,7 @@
     "cruiseLine": "Oceania Cruises",
     "arrival": "08:00",
     "departure": "18:00",
-    "timeInPort": "10 hours",
-    "terminal": "",
-    "callType": "scheduled",
-    "notes": "Research schedule from published cruise-timetable sources; berth arrangements can vary. Confirm with your cruise line before sailing."
+    "callType": "Port of call",
+    "timeInPort": "10h"
   }
 ]
